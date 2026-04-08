@@ -79,7 +79,5 @@ This modular pipeline ensures efficient data processing, scalability, and clear 
 
 ---
 
-## 📂 Project Structure
-
 
 
