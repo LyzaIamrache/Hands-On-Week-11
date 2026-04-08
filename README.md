@@ -71,13 +71,33 @@ This modular pipeline ensures efficient data processing, scalability, and clear 
 * Interactive dashboard for user interaction and exploration  
 
 ---
-
 ### 🎤 Optional Voice Input
 
 * Allows users to interact with the system using speech input  
 * Enhances accessibility and user experience  
 
 ---
+## ▶️ How to Run
 
+```bash
+pip install -r requirements.txt
+streamlit run app/streamlit_app.py
+---
+## 📊 Results
 
+The system demonstrates:
+
+- Successful integration of AI with a real-world application  
+- Interactive querying through a Streamlit-based interface  
+- Efficient retrieval and response generation using an AI agent  
+- A functional prototype for weekly schedule management  
+- Support for student well-being through informational insights  
+
+Overall, the project showcases a complete end-to-end pipeline combining data, AI modeling, and user interaction in a Smart Campus environment.
+---
+## ⚖️ Ethical Considerations
+
+- This system provides informational support only  
+- It does not replace professional or medical advice  
+- No personal or sensitive data is collected  
 
